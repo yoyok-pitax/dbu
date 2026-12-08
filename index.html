@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dapur Bunda Usti (DBU) - Aneka Kue & Bolu Lezat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-amber-50 text-slate-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white/90 backdrop-blur-md fixed w-full z-20 top-0 border-b border-amber-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <span class="text-2xl">🍰</span>
+                <span class="font-extrabold text-xl tracking-tight text-amber-900">Dapur Bunda Usti</span>
+            </a>
+            <div class="flex items-center gap-4 text-sm font-semibold">
+                <a href="#galeri" class="text-slate-600 hover:text-amber-700 transition">Galeri Kue</a>
+                <a href="#kontak" class="text-slate-600 hover:text-amber-700 transition">Kontak & Lokasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="pt-28 pb-16 px-4 bg-gradient-to-b from-amber-100/60 to-amber-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="bg-amber-200/80 text-amber-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Freshly Baked Everyday 🎂
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-amber-950 mt-4 leading-tight">
+                Kelezatan Kue Rumahan Otentik khas Dapur Bunda Usti
+            </h1>
+            <p class="text-slate-600 mt-4 text-sm md:text-base max-w-2xl mx-auto">
+                Dibuat dengan bahan pilihan berkualitas, tanpa pengawet, higienis, dan rasa manis pas yang selalu bikin kangen keluarga.
+            </p>
+            <div class="mt-6 flex justify-center gap-3">
+                <a href="https://wa.me/6285715314443?text=Halo%20Dapur%20Bunda%20Usti,%20saya%20mau%20pesan%20kue" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition flex items-center gap-2 text-sm">
+                    💬 Pesan via WhatsApp
+                </a>
+                <a href="#galeri" class="bg-white hover:bg-amber-100 text-amber-900 font-semibold px-5 py-3 rounded-xl border border-amber-200 transition text-sm">
+                    Lihat Katalog
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI PRODUK -->
+    <section id="galeri" class="py-12 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-2xl md:text-3xl font-bold text-amber-950">Galeri Spesial DBU</h2>
+            <p class="text-xs md:text-sm text-slate-500 mt-1">Pilihan bolu & kue favorit keluarga</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            
+            <!-- KARTU KUE 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-amber-100 hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format&fit=crop&q=80" alt="Bolu Panggang Klasik" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded">Best Seller</span>
+                    <h3 class="font-bold text-lg text-slate-800 mt-1">Bolu Panggang Klasik</h3>
+                    <p class="text-slate-500 text-xs mt-1">Tekstur lembut, aroma butter alami yang harum, cocok untuk teman minum teh.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <span class="font-extrabold text-amber-900 text-sm">Rp 45.000</span>
+                        <a href="https://wa.me/6285715314443?text=Saya%20mau%20pesan%20Bolu%20Panggang%20Klasik" target="_blank" class="bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white px-3 py-1.5 rounded-lg text-xs font-semibold transition border border-emerald-200">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KARTU KUE 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-amber-100 hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&auto=format&fit=crop&q=80" alt="Brownies Fudgy Cokelat" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded">Favorit</span>
+                    <h3 class="font-bold text-lg text-slate-800 mt-1">Brownies Fudgy Cokelat</h3>
+                    <p class="text-slate-500 text-xs mt-1">Shiny crust di luar, lumer dan nyokelat banget di dalam dengan topping melimpah.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <span class="font-extrabold text-amber-900 text-sm">Rp 55.000</span>
+                        <a href="https://wa.me/6285715314443?text=Saya%20mau%20pesan%20Brownies%20Fudgy" target="_blank" class="bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white px-3 py-1.5 rounded-lg text-xs font-semibold transition border border-emerald-200">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KARTU KUE 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-amber-100 hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=500&auto=format&fit=crop&q=80" alt="Lapis Legit Spesial" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded">Pre-Order</span>
+                    <h3 class="font-bold text-lg text-slate-800 mt-1">Lapis Legit Spesial</h3>
+                    <p class="text-slate-500 text-xs mt-1">Resep berlapis-lapis otentik dengan rempah manis khas yang legendaris.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <span class="font-extrabold text-amber-900 text-sm">Rp 120.000</span>
+                        <a href="https://wa.me/6285715314443?text=Saya%20mau%20tanya%20Lapis%20Legit" target="_blank" class="bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white px-3 py-1.5 rounded-lg text-xs font-semibold transition border border-emerald-200">
+                            Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER & KONTAK -->
+    <footer id="kontak" class="bg-amber-950 text-amber-100 py-8 px-4 mt-12 text-center text-xs">
+        <div class="max-w-4xl mx-auto space-y-3">
+            <h3 class="font-bold text-base text-white">Dapur Bunda Usti (DBU)</h3>
+            <p class="text-amber-200/80">Menerima pesanan kue acara keluarga, arisan, syukuran, dan hantaran.</p>
+            <div class="pt-3 border-t border-amber-900 text-amber-400">
+                © Dapur Bunda Usti — All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
